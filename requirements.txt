@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Hotel Availability MCP Server – Dependencias
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Framework web
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# MCP SDK
+mcp>=1.1.0
+
+# HTTP client (para el repositorio de API externa)
+httpx>=0.27.0
+
+# Validación y configuración
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+
+# SSE (dependencia transitiva de mcp, explícita para claridad)
+sse-starlette>=2.1.0
+starlette>=0.41.0

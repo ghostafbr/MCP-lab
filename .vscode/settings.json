@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python -m py_compile hotel_mcp_server\\\\infrastructure\\\\repositories\\\\hotel_api_repository\\.py; python -m py_compile hotel_mcp_server\\\\infrastructure\\\\mcp\\\\tools\\.py; python -m py_compile hotel_mcp_server\\\\infrastructure\\\\mcp\\\\server\\.py; python -m py_compile hotel_mcp_server\\\\infrastructure\\\\delivery\\\\app\\.py; python -m py_compile hotel_mcp_server\\\\main\\.py; echo \"All files OK\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
